@@ -1,0 +1,25 @@
+man ls
+pwd
+ls
+mkdir LinuxLab
+rmdir LinuxLab
+touch file1.txt
+cp file1.txt file2.txt
+mv file2.txt newfile.txt
+cat file1.txt
+more file1.txt
+head -n 5 file1.txt
+tail -n 5 file1.txt
+date
+cal
+who
+whoami
+echo "Hello Linux"
+history
+wc file1.txt
+sort file1.txt
+grep "Linux" file1.txt
+find -name "file1.txt"
+echo "Hello Linux" > output.txt
+echo "Welcome to Ubuntu" >> output.txt
+ls | sort
